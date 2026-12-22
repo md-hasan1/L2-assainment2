@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node init && node ./dist/app/server.js",
-    "build": "node init && tsc",
-    "start:dev": "node init && ts-node-dev --respawn --transpile-only ./src/app/server.ts"
+    "start": "node ./dist/app/server.js",
+    "build": "tsc",
+    "start:dev": "ts-node-dev --respawn --transpile-only ./src/app/server.ts"
   },
   "keywords": [],
   "author": "",
